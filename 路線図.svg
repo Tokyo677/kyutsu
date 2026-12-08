@@ -27,15 +27,15 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="true"
-     inkscape:zoom="0.0625"
-     inkscape:cx="4336"
-     inkscape:cy="8440"
+     inkscape:zoom="0.5"
+     inkscape:cx="5596"
+     inkscape:cy="6355"
      inkscape:window-width="1920"
      inkscape:window-height="1009"
      inkscape:window-x="1072"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer1"
+     inkscape:current-layer="g929"
      showguides="false"
      inkscape:export-bgcolor="#ffffffff">
     <inkscape:grid
@@ -491,7 +491,7 @@
        sodipodi:nodetypes="cccccccccccccccccccccccccccccc" />
     <path
        style="fill:none;stroke:#00ffff;stroke-width:11.3008;stroke-miterlimit:3;stroke-dasharray:none;paint-order:stroke markers fill"
-       d="m -2852.2178,-1278.7847 -41.4103,-69.4066 -419.6018,-30.567 -273.7138,-361.2466 5.5577,-393.203 -90.3117,-227.8632 -511.3028,-544.6487 -467.8838,-389.0348 -520.6786,-263.3399 -80.5619,-1164.2166 -5.8947,-58.9477 -188.6327,-251.5101 -31.4387,-532.4939"
+       d="m -2852.2178,-1278.7847 -41.4103,-69.4066 -419.6018,-30.567 -273.7138,-361.2466 5.5577,-393.203 -90.3117,-227.8632 -511.3028,-544.6487 -467.8838,-389.0348 -520.6786,-263.3399 -80.5619,-1164.2166 -5.8947,-58.9477 -188.6327,-251.5101 -31.4387,-532.4939 15.7196,-852.7761 -19.6492,-112.0006 -94.3163,-47.1581 -131.6498,-121.8252"
        id="path164"
        sodipodi:nodetypes="ccccccccccccc" />
     <ellipse
@@ -502,6 +502,30 @@
        rx="117.85241"
        ry="58.953312"
        transform="rotate(-11.067626)" />
+    <path
+       style="fill:#00ffff;stroke-width:94.6966;stroke-miterlimit:3;paint-order:stroke markers fill"
+       d="m -5704.4039,-6697.419 54.187,-72.2493 -141.7198,-480.7359 -450.6898,-34.0405 257.5618,413.3494 105.5952,112.5422 z"
+       id="path167" />
+    <g
+       id="g929"
+       inkscape:label="彼鳴川">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:37.0508px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#00ffff;fill-opacity:1;stroke:none;stroke-width:1.51254;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
+         x="-8542.8174"
+         y="-7244.5581"
+         id="text14-5-9-9-7-9-2-6-1-7-3-6-3-2-58-6-3-55-88-1-7-4-6-2-5-29-8-8-8-1"
+         inkscape:label="高島川"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:37.0508px;font-family:Meiryo;-inkscape-font-specification:'Meiryo Bold';fill:#00ffff;fill-opacity:1;stroke-width:1.51254"
+           x="-8542.8174"
+           y="-7244.5581"
+           sodipodi:role="line"
+           id="tspan346-4-2-5">彼鳴川</tspan></text>
+      <path
+         style="fill:none;stroke:#00ffff;stroke-width:11.30082604;stroke-miterlimit:3;stroke-dasharray:none;paint-order:stroke markers fill"
+         d="m -6540.8676,-7306.0606 -727.1868,113.9683 -604.9577,-98.2574 -581.9024,74.5071 -687.756,-66.7617 -793.8288,-31.4388 -282.9487,-196.4923 h -833.127 l -58.023,-58.0437 v -116.7104"
+         id="path493" />
+    </g>
   </g>
   <g
      inkscape:groupmode="layer"
@@ -3288,31 +3312,32 @@
     </g>
     <g
        id="g129"
-       inkscape:label="東野県都落市">
+       inkscape:label="東野県都落市"
+       style="stroke-width:1.00157483;stroke-dasharray:none">
       <text
          xml:space="preserve"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.544309;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:1.00157483;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
          x="-1248.2402"
          y="-1154.9595"
          id="text14-5-9-9-7-9-2-6-1-7-3-6-3-2-58-6-3-5-5-6-8-6-4"
          transform="translate(1.777239e-5,2.2552514e-5)"><tspan
            sodipodi:role="line"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Meiryo;-inkscape-font-specification:'Meiryo Bold';stroke-width:0.544309"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Meiryo;-inkscape-font-specification:'Meiryo Bold';stroke-width:1.00157483;stroke-dasharray:none"
            x="-1248.2402"
            y="-1154.9595"
            id="tspan100-15-3" /><tspan
            sodipodi:role="line"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Meiryo;-inkscape-font-specification:'Meiryo Bold';stroke-width:0.544309"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Meiryo;-inkscape-font-specification:'Meiryo Bold';stroke-width:1.00157483;stroke-dasharray:none"
            x="-1248.2402"
            y="-1141.6262"
            id="tspan110-42-12">東野県</tspan><tspan
            sodipodi:role="line"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Meiryo;-inkscape-font-specification:'Meiryo Bold';stroke-width:0.544309"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Meiryo;-inkscape-font-specification:'Meiryo Bold';stroke-width:1.00157483;stroke-dasharray:none"
            x="-1248.2402"
            y="-1128.2928"
            id="tspan11-0-3">都落市</tspan></text>
       <path
-         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.00157;stroke-miterlimit:3;paint-order:stroke markers fill"
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.00157483;stroke-miterlimit:3;paint-order:stroke markers fill;stroke-dasharray:none"
          d="m -1539.6326,-1726.6732 77.7817,851.3565 181.8207,411.2165 136.75,37.25 -28.75,-367.75 4.9265,-0.12829 281.56244,-1.5625 -52.00071,-450.77931 -50.63751,-438.7279 z"
          id="path107"
          sodipodi:nodetypes="cccccccccc" />
@@ -5148,6 +5173,36 @@
          id="path129"
          sodipodi:nodetypes="ccccccccccc" />
     </g>
+    <g
+       id="g493"
+       inkscape:label="沖津県玉手市">
+      <text
+         xml:space="preserve"
+         style="stroke-width:1.00157;stroke-dasharray:none;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-dashoffset:0;paint-order:markers fill stroke"
+         x="-1699.7612"
+         y="-1312.4187"
+         id="text14-5-9-9-7-9-2-6-1-7-3-6-3-2-58-6-3-5-5-6-8-6-4-8"
+         transform="translate(1.777239e-5,2.2552514e-5)"><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Meiryo;-inkscape-font-specification:'Meiryo Bold';stroke-width:1.00157;stroke-dasharray:none"
+           x="-1699.7612"
+           y="-1312.4187"
+           id="tspan100-15-3-2" /><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Meiryo;-inkscape-font-specification:'Meiryo Bold';stroke-width:1.00157;stroke-dasharray:none"
+           x="-1699.7612"
+           y="-1299.0854"
+           id="tspan110-42-12-4">沖津県</tspan><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Meiryo;-inkscape-font-specification:'Meiryo Bold';stroke-width:1.00157;stroke-dasharray:none"
+           x="-1699.7612"
+           y="-1285.7521"
+           id="tspan11-0-3-5">玉手市</tspan></text>
+      <path
+         style="fill:none;stroke-width:1.00157483;stroke-miterlimit:3;paint-order:stroke markers fill;stroke:#000000;stroke-dasharray:none"
+         d="M -1476.4348,-1034.5038 H -1798.03 l -172,-51.5962 -144,-40 -152.5082,24.5094 -72.1249,-35.3554 53.7401,-56.5685 94.7523,-50.9117 25.4559,-291.328 -63.6397,-158.3919 209.3037,-26.8701 217.7888,35.3554 261.718,-40.9238 z"
+         id="path168" />
+    </g>
   </g>
   <g
      inkscape:label="路線"
@@ -6449,10 +6504,10 @@
     </g>
     <path
        style="fill:none;stroke:#ff8080;stroke-width:11.3386;stroke-linejoin:bevel;stroke-dasharray:none;paint-order:markers fill stroke"
-       d="M 1366.0625,281.58676 1056.3496,77.939942 802.26897,-87.753475 -491.58027,-458.23601 h -544.60213 l -22.6274,-263.35372 -61.0464,-206.1347 -521.6097,-137.51917 -36.7695,127.27921 -149.164,117.45814 c 0,0 -47.0521,93.70667 -71.3246,47.07464 0,0 -11.4455,-109.55589 -40.3807,-109.55589 H -5126.04"
+       d="M 1366.0625,281.58676 1056.3496,77.939942 802.26897,-87.753475 -491.58027,-458.23601 h -544.60213 l -22.6274,-263.35372 -61.0464,-206.1347 -521.6097,-137.51917 -36.7695,127.27921 -149.164,117.45814 c 0,0 -47.0521,93.70667 -71.3246,47.07464 -1.4538,-72.56501 -27.636,-116.63969 -67.5107,-142.71164 -14.1362,-9.24297 -63.9346,-11.27355 -81.0209,-16.45855 -32.9348,-9.99434 -26.9981,-5.83292 -98.7792,-46.13801 l -117.4171,-164.55389 -366.7749,-34.6399 -217.6634,-32.7126 -107.3176,-52.1446 -102.7557,-10.7551 -69.6145,19.9042 -77.2951,53.7678 -89.3925,12.2326 -49.6116,62.8005 -22.3172,146.60961 -78.9039,54.32735 -13.9301,113.05771 -35.135,23.95232 -258.7007,1.29058 -301.4483,-97.04772 -1071.7276,-0.33655"
        id="path105"
        inkscape:label="SJR沖津線"
-       sodipodi:nodetypes="ccccccccccccc" />
+       sodipodi:nodetypes="cccccccccccssccccccccccccccccc" />
     <path
        style="display:inline;fill:none;fill-opacity:1;stroke:#ff5555;stroke-width:11.3386;stroke-linejoin:bevel;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="m 1083.0776,1413.8965 v 123.0366 l 32.2719,59.1775 12.6295,17.1901 h 74.036 69.2501 l 44.5,48.0959 72,146.5 v 94.5 230.5472 l -118.5001,87 -152,153 -206.24656,88.7783 H 357.68631 L 93.228244,2197.2641 -42.536285,2009.1737 H -301.33748 -724.18751 l -275.77176,44.0252 -129.27553,26.2822 -333.4679,-106.3827 -134.2289,14.4481 -372.4007,86.5441 -139.388,83.2925 -13.4281,49.8058 0.6923,109.806 -17.2234,51.6654 -44.5124,60.0886 -455.7149,-0.487 -890.3401,111.0875 -906.0965,96.4918"
@@ -22748,7 +22803,7 @@
     <g
        id="g1303"
        inkscape:label="西玉手"
-       transform="translate(-354.15425,-314.19501)">
+       transform="translate(-269.79265,-357.80213)">
       <circle
          style="fill:#ffffff;stroke:#28220b;stroke-width:1.04187;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
          id="path11-3-8-1-1-4-1-7-50-0-4-5-8-7-5-7-6"
@@ -22758,19 +22813,19 @@
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.544309;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
-         x="-1739.0299"
-         y="-548.24481"
+         x="-1718.9448"
+         y="-576.67206"
          id="text14-5-9-6-0-8-3-6-5-37-6-3-6-3-7-1-3-9-8-6"><tspan
            sodipodi:role="line"
            id="tspan14-2-4-4-0-8-9-0-3-3-4-8-4-8-9-7-2-2-6-5"
            style="font-size:16px;stroke-width:0.544309"
-           x="-1739.0299"
-           y="-548.24481">西玉手</tspan></text>
+           x="-1718.9448"
+           y="-576.67206">西玉手</tspan></text>
     </g>
     <g
        id="g1302"
        inkscape:label="亀沼"
-       transform="translate(-321.26762,-314.18305)">
+       transform="translate(-303.43064,-574.74488)">
       <circle
          style="fill:#ffffff;stroke:#28220b;stroke-width:1.04187;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
          id="path11-3-8-1-1-4-1-7-50-0-4-5-8-7-5-7-6-8"
@@ -22780,19 +22835,19 @@
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.544309;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
-         x="-1961.1289"
-         y="-547.65686"
+         x="-1948.4113"
+         y="-576.60187"
          id="text14-5-9-6-0-8-3-6-5-37-6-3-6-3-7-1-3-9-8-6-1"><tspan
            sodipodi:role="line"
            id="tspan14-2-4-4-0-8-9-0-3-3-4-8-4-8-9-7-2-2-6-5-3"
            style="font-size:16px;stroke-width:0.544309"
-           x="-1961.1289"
-           y="-547.65686">亀沼</tspan></text>
+           x="-1948.4113"
+           y="-576.60187">亀沼</tspan></text>
     </g>
     <g
        id="g1301"
        inkscape:label="炭谷町"
-       transform="translate(-333.92833,-314.26066)">
+       transform="translate(-360.38503,-597.66716)">
       <circle
          style="fill:#ffffff;stroke:#28220b;stroke-width:1.04187;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
          id="path11-3-8-1-1-4-1-7-50-0-4-5-8-7-5-7-6-1"
@@ -22814,7 +22869,7 @@
     <g
        id="g1300"
        inkscape:label="彼鳴川"
-       transform="translate(-307.28252,-314.096)">
+       transform="translate(-433.43684,-632.83419)">
       <circle
          style="fill:#ffffff;stroke:#28220b;stroke-width:1.04187;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
          id="path11-3-8-1-1-4-1-7-50-0-4-5-8-7-5-7-6-2"
@@ -22824,14 +22879,14 @@
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.544309;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
-         x="-2352.3074"
-         y="-547.8703"
+         x="-2331.9797"
+         y="-576.34412"
          id="text14-5-9-6-0-8-3-6-5-37-6-3-6-3-7-1-3-9-8-6-8"><tspan
            sodipodi:role="line"
            id="tspan14-2-4-4-0-8-9-0-3-3-4-8-4-8-9-7-2-2-6-5-4"
            style="font-size:16px;stroke-width:0.544309"
-           x="-2352.3074"
-           y="-547.8703">彼鳴川</tspan></text>
+           x="-2331.9797"
+           y="-576.34412">彼鳴川</tspan></text>
     </g>
     <g
        id="g672"
@@ -23955,18 +24010,18 @@
     <g
        id="g1299"
        inkscape:label="怒蔵"
-       transform="translate(-220.54262,-314.24338)">
+       transform="translate(-458.05912,-703.9545)">
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.544309;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
-         x="-2591.8394"
-         y="-548.00262"
+         x="-2594.3394"
+         y="-577.25262"
          id="text14-5-9-6-0-8-3-6-5-37-6-3-6-3-7-1-3-9-8-6-88"><tspan
            sodipodi:role="line"
            id="tspan14-2-4-4-0-8-9-0-3-3-4-8-4-8-9-7-2-2-6-5-2"
            style="font-size:16px;stroke-width:0.544309"
-           x="-2591.8394"
-           y="-548.00262">怒蔵</tspan></text>
+           x="-2594.3394"
+           y="-577.25262">怒蔵</tspan></text>
       <circle
          style="fill:#ffffff;stroke:#28220b;stroke-width:1.04187;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
          id="path11-3-8-1-1-4-1-7-50-0-4-5-8-7-5-7-6-23"
@@ -23977,18 +24032,18 @@
     <g
        id="g1298"
        inkscape:label="三夜"
-       transform="translate(-176.13968,-314.31289)">
+       transform="translate(-575.68706,-495.55244)">
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.544309;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
-         x="-2775.782"
-         y="-548.24481"
+         x="-2754.6074"
+         y="-563.71649"
          id="text14-5-9-6-0-8-3-6-5-37-6-3-6-3-7-1-3-9-8-6-9"><tspan
            sodipodi:role="line"
            id="tspan14-2-4-4-0-8-9-0-3-3-4-8-4-8-9-7-2-2-6-5-8"
            style="font-size:16px;stroke-width:0.544309"
-           x="-2775.782"
-           y="-548.24481">三夜</tspan></text>
+           x="-2754.6074"
+           y="-563.71649">三夜</tspan></text>
       <circle
          style="fill:#ffffff;stroke:#28220b;stroke-width:1.04187;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
          id="path11-3-8-1-1-4-1-7-50-0-4-5-8-7-5-7-6-85"
@@ -23999,7 +24054,7 @@
     <g
        id="g1297"
        inkscape:label="当辺"
-       transform="translate(-134.22631,-314.43056)">
+       transform="translate(-574.42048,-218.08384)">
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.544309;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
@@ -24021,7 +24076,7 @@
     <g
        id="g1296"
        inkscape:label="春見"
-       transform="translate(-80.113436,-314.32325)">
+       transform="translate(-489.59901,-217.75533)">
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.544309;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
@@ -24043,7 +24098,7 @@
     <g
        id="g1295"
        inkscape:label="西河内"
-       transform="translate(0,-314.27538)">
+       transform="translate(-368.98557,-217.70746)">
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.544309;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
@@ -24065,18 +24120,18 @@
     <g
        id="g1294"
        inkscape:label="上武柳"
-       transform="translate(0,-314.32114)">
+       transform="translate(-252.15599,-231.33906)">
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.544309;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
-         x="-3545.728"
-         y="-548.24481"
+         x="-3524.4265"
+         y="-577.32458"
          id="text14-5-9-6-0-8-3-6-5-37-6-3-6-3-7-1-3-9-8-6-2"><tspan
            sodipodi:role="line"
            id="tspan14-2-4-4-0-8-9-0-3-3-4-8-4-8-9-7-2-2-6-5-0"
            style="font-size:16px;stroke-width:0.544309"
-           x="-3545.728"
-           y="-548.24481">上武柳</tspan></text>
+           x="-3524.4265"
+           y="-577.32458">上武柳</tspan></text>
       <circle
          style="fill:#ffffff;stroke:#28220b;stroke-width:1.04187;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
          id="path11-3-8-1-1-4-1-7-50-0-4-5-8-7-5-7-6-87"
@@ -24087,18 +24142,18 @@
     <g
        id="g1293"
        inkscape:label="下武柳"
-       transform="translate(0,-314.52773)">
+       transform="translate(-162.00001,-259.71523)">
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.544309;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
-         x="-3720.7432"
-         y="-548.24481"
+         x="-3700.1985"
+         y="-576.60065"
          id="text14-5-9-6-0-8-3-6-5-37-6-3-6-3-7-1-3-9-8-6-0"><tspan
            sodipodi:role="line"
            id="tspan14-2-4-4-0-8-9-0-3-3-4-8-4-8-9-7-2-2-6-5-7"
            style="font-size:16px;stroke-width:0.544309"
-           x="-3720.7432"
-           y="-548.24481">下武柳</tspan></text>
+           x="-3700.1985"
+           y="-576.60065">下武柳</tspan></text>
       <circle
          style="fill:#ffffff;stroke:#28220b;stroke-width:1.04187;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
          id="path11-3-8-1-1-4-1-7-50-0-4-5-8-7-5-7-6-93"
@@ -24109,7 +24164,7 @@
     <g
        id="g1292"
        inkscape:label="油谷"
-       transform="translate(0,-314.16489)">
+       transform="translate(-83.345579,-289.33455)">
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.544309;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
@@ -24135,14 +24190,14 @@
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1;font-family:Meiryo;-inkscape-font-specification:Meiryo;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.544309;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
-         x="-4053.0017"
-         y="-547.97137"
+         x="-4048.6782"
+         y="-575.86212"
          id="text14-5-9-6-0-8-3-6-5-37-6-3-6-3-7-1-3-9-8-6-18"><tspan
            sodipodi:role="line"
            id="tspan14-2-4-4-0-8-9-0-3-3-4-8-4-8-9-7-2-2-6-5-26"
            style="font-size:16px;stroke-width:0.544309"
-           x="-4053.0017"
-           y="-547.97137">華橋</tspan></text>
+           x="-4048.6782"
+           y="-575.86212">華橋</tspan></text>
       <circle
          style="fill:#ffffff;stroke:#28220b;stroke-width:1.04187;stroke-dasharray:none;stroke-dashoffset:0;paint-order:markers fill stroke"
          id="path11-3-8-1-1-4-1-7-50-0-4-5-8-7-5-7-6-0"
@@ -38589,5 +38644,9 @@
            x="700.16913"
            y="476.48602">東野上牧</tspan></text>
     </g>
+    <path
+       style="fill:none;stroke:#00ffff;stroke-width:4.06677;stroke-miterlimit:3;stroke-dasharray:none;paint-order:stroke markers fill"
+       d="m -2019.0608,-1267.1226 -76.9792,-78.4374 80,-102 5,-177 65,-66"
+       id="path494" />
   </g>
 </svg>
